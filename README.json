@@ -75,11 +75,11 @@
                     "id": 46041284,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-12-01T04:06:19Z",
+                    "last_commit": "2026-12-02T02:44:04Z",
                     "open_issues": 1905,
                     "owner": "VSCodeVim",
                     "repo": "Vim",
-                    "stars": 15231,
+                    "stars": 15233,
                     "topics": [
                       "keybindings",
                       "typescript",
@@ -142,11 +142,11 @@
                     "id": 44662669,
                     "language": "Java",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-30T20:05:35Z",
-                    "open_issues": 3341,
+                    "last_commit": "2026-12-02T12:45:17Z",
+                    "open_issues": 3330,
                     "owner": "dbeaver",
                     "repo": "dbeaver",
-                    "stars": 52583,
+                    "stars": 52601,
                     "topics": [
                       "ai",
                       "database",
@@ -293,7 +293,7 @@
                 "open_issues": 54,
                 "owner": "cointop-sh",
                 "repo": "cointop",
-                "stars": 4382,
+                "stars": 4383,
                 "topics": [
                   "bitcoin",
                   "blockchain",
@@ -342,7 +342,7 @@
                 "open_issues": 1,
                 "owner": "jarun",
                 "repo": "nnn",
-                "stars": 22157,
+                "stars": 22160,
                 "topics": [
                   "android",
                   "batch-rename",
@@ -384,7 +384,7 @@
                 "open_issues": 895,
                 "owner": "ranger",
                 "repo": "ranger",
-                "stars": 17468,
+                "stars": 17469,
                 "topics": [
                   "console",
                   "file-launcher",
@@ -411,7 +411,7 @@
                 "open_issues": 76,
                 "owner": "gokcehan",
                 "repo": "lf",
-                "stars": 9612,
+                "stars": 9613,
                 "topics": [
                   "file-manager",
                   "terminal"
@@ -435,7 +435,7 @@
                 "open_issues": 4,
                 "owner": "sayanarijit",
                 "repo": "xplr",
-                "stars": 4856,
+                "stars": 4857,
                 "topics": [
                   "cli",
                   "command-line",
@@ -623,11 +623,11 @@
                     "id": 46041284,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-12-01T04:06:19Z",
+                    "last_commit": "2026-12-02T02:44:04Z",
                     "open_issues": 1905,
                     "owner": "VSCodeVim",
                     "repo": "Vim",
-                    "stars": 15231,
+                    "stars": 15233,
                     "topics": [
                       "keybindings",
                       "typescript",
@@ -654,7 +654,7 @@
                     "open_issues": 63,
                     "owner": "vscode-neovim",
                     "repo": "vscode-neovim",
-                    "stars": 7768,
+                    "stars": 7770,
                     "topics": [
                       "hacktoberfest",
                       "neovim",
@@ -968,11 +968,11 @@
                 "id": 219616873,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-30T07:53:06Z",
-                "open_issues": 276,
+                "last_commit": "2026-12-01T08:15:53Z",
+                "open_issues": 275,
                 "owner": "charmbracelet",
                 "repo": "glow",
-                "stars": 28271,
+                "stars": 28294,
                 "topics": [
                   "cli",
                   "excitement",
@@ -995,10 +995,10 @@
                 "language": "Go",
                 "license": "MIT",
                 "last_commit": "2026-11-20T15:15:06Z",
-                "open_issues": 12,
+                "open_issues": 13,
                 "owner": "antonmedv",
                 "repo": "fx",
-                "stars": 20726,
+                "stars": 20727,
                 "topics": [
                   "cli",
                   "command-line",
@@ -1024,7 +1024,7 @@
                 "open_issues": 91,
                 "owner": "gollum",
                 "repo": "gollum",
-                "stars": 14355,
+                "stars": 14357,
                 "topics": [
                   "documentation",
                   "documentation-tool",
@@ -1053,7 +1053,7 @@
                 "open_issues": 0,
                 "owner": "fairyglade",
                 "repo": "ly",
-                "stars": 7695,
+                "stars": 7696,
                 "topics": [
                   "linux",
                   "login",
@@ -1137,7 +1137,7 @@
                 "open_issues": 53,
                 "owner": "rndusr",
                 "repo": "stig",
-                "stars": 627,
+                "stars": 626,
                 "topics": [
                   "asyncio",
                   "bittorrent",
@@ -1245,7 +1245,7 @@
                 "open_issues": 227,
                 "owner": "ncmpcpp",
                 "repo": "ncmpcpp",
-                "stars": 2512,
+                "stars": 2513,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:49:05.388Z"
@@ -1365,7 +1365,7 @@
                     "open_issues": 306,
                     "owner": "Rigellute",
                     "repo": "spotify-tui",
-                    "stars": 19444,
+                    "stars": 19447,
                     "topics": [
                       "cli",
                       "rust",
@@ -1485,7 +1485,7 @@
                 "open_issues": 115,
                 "owner": "andmarti1424",
                 "repo": "sc-im",
-                "stars": 5723,
+                "stars": 5726,
                 "topics": [
                   "console",
                   "console-application",
@@ -1594,11 +1594,11 @@
                 "id": 130464961,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T19:55:40Z",
-                "open_issues": 568,
+                "last_commit": "2026-12-01T18:40:02Z",
+                "open_issues": 578,
                 "owner": "sharkdp",
                 "repo": "bat",
-                "stars": 61644,
+                "stars": 61686,
                 "topics": [
                   "cli",
                   "command-line",
@@ -1726,7 +1726,7 @@
                     "open_issues": 12,
                     "owner": "codemirror",
                     "repo": "dev",
-                    "stars": 7797,
+                    "stars": 7798,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:49:05.388Z"
@@ -1739,11 +1739,11 @@
                 "id": 92111509,
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-12-01T01:06:42Z",
-                "open_issues": 564,
+                "last_commit": "2026-12-02T12:13:08Z",
+                "open_issues": 588,
                 "owner": "TriliumNext",
                 "repo": "Trilium",
-                "stars": 39208,
+                "stars": 39236,
                 "topics": [
                   "electron",
                   "electron-app",
@@ -1845,10 +1845,10 @@
                 "language": "Rust",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T23:58:13Z",
-                "open_issues": 119,
+                "open_issues": 121,
                 "owner": "ulyssa",
                 "repo": "iamb",
-                "stars": 1342,
+                "stars": 1343,
                 "topics": [
                   "matrix",
                   "matrix-client",
@@ -1962,7 +1962,7 @@
                 "language": "Rust",
                 "license": "GPL-2.0",
                 "last_commit": "2026-12-01T03:44:12Z",
-                "open_issues": 1,
+                "open_issues": 0,
                 "owner": "pkulak",
                 "repo": "matui",
                 "stars": 131,
@@ -2017,11 +2017,11 @@
                 "id": 134017286,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-30T17:29:56Z",
-                "open_issues": 1084,
+                "last_commit": "2026-12-02T12:39:32Z",
+                "open_issues": 1059,
                 "owner": "jesseduffield",
                 "repo": "lazygit",
-                "stars": 84207,
+                "stars": 84233,
                 "topics": [
                   "cli",
                   "git",
@@ -2048,7 +2048,7 @@
                     "language": "Rust",
                     "license": "MIT",
                     "last_commit": "2026-10-06T07:08:04Z",
-                    "open_issues": 369,
+                    "open_issues": 368,
                     "owner": "gitui-org",
                     "repo": "gitui",
                     "stars": 22702,
@@ -2075,7 +2075,7 @@
                 "language": "Rust",
                 "license": "MIT",
                 "last_commit": "2026-10-06T07:08:04Z",
-                "open_issues": 369,
+                "open_issues": 368,
                 "owner": "gitui-org",
                 "repo": "gitui",
                 "stars": 22702,
@@ -2109,7 +2109,7 @@
                 "open_issues": 238,
                 "owner": "jonas",
                 "repo": "tig",
-                "stars": 13392,
+                "stars": 13394,
                 "topics": [
                   "c",
                   "git",
@@ -2147,7 +2147,7 @@
                     "open_issues": 92,
                     "owner": "akinomyoga",
                     "repo": "ble.sh",
-                    "stars": 4950,
+                    "stars": 4958,
                     "topics": [
                       "auto-complete",
                       "bash",
@@ -2179,11 +2179,11 @@
                     "id": 320469278,
                     "language": "Shell",
                     "license": "MIT",
-                    "last_commit": "2026-07-19T15:19:45Z",
-                    "open_issues": 133,
+                    "last_commit": "2026-12-02T12:49:11Z",
+                    "open_issues": 123,
                     "owner": "jeffreytse",
                     "repo": "zsh-vi-mode",
-                    "stars": 4496,
+                    "stars": 4498,
                     "topics": [
                       "antigen",
                       "awesome",
@@ -2261,7 +2261,7 @@
                 "open_issues": 110,
                 "owner": "rvaiya",
                 "repo": "warpd",
-                "stars": 3667,
+                "stars": 3668,
                 "topics": [
                   "c",
                   "keyboard",
@@ -2294,7 +2294,7 @@
                 "open_issues": 90,
                 "owner": "pit-ray",
                 "repo": "win-vind",
-                "stars": 2249,
+                "stars": 2248,
                 "topics": [
                   "emulation",
                   "hotkey",
@@ -2465,7 +2465,7 @@
                 "open_issues": 628,
                 "owner": "aristocratos",
                 "repo": "btop",
-                "stars": 35597,
+                "stars": 35612,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:49:05.388Z"
@@ -2486,7 +2486,7 @@
                 "open_issues": 419,
                 "owner": "hluk",
                 "repo": "CopyQ",
-                "stars": 12732,
+                "stars": 12740,
                 "topics": [
                   "clipboard",
                   "clipboard-manager",
@@ -2597,11 +2597,11 @@
                 "id": 51980455,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-18T15:50:57Z",
-                "open_issues": 347,
+                "last_commit": "2026-12-01T23:19:52Z",
+                "open_issues": 346,
                 "owner": "alacritty",
                 "repo": "alacritty",
-                "stars": 66400,
+                "stars": 66439,
                 "topics": [
                   "bsd",
                   "gpu",
@@ -2629,11 +2629,11 @@
                 "id": 36836475,
                 "language": "C",
                 "license": "ISC",
-                "last_commit": "2026-11-30T17:43:13Z",
-                "open_issues": 31,
+                "last_commit": "2026-12-02T12:43:47Z",
+                "open_issues": 34,
                 "owner": "tmux",
                 "repo": "tmux",
-                "stars": 50715,
+                "stars": 50739,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:49:05.388Z"
@@ -2710,7 +2710,7 @@
                 "open_issues": 930,
                 "owner": "mawww",
                 "repo": "kakoune",
-                "stars": 11162,
+                "stars": 11163,
                 "topics": [
                   "c-plus-plus",
                   "console-application",
@@ -2789,7 +2789,7 @@
                 "open_issues": 8,
                 "owner": "mathall",
                 "repo": "rim",
-                "stars": 627,
+                "stars": 628,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:49:05.388Z"
@@ -2833,10 +2833,10 @@
                     "language": "Emacs Lisp",
                     "license": "MIT",
                     "last_commit": "2026-11-27T07:53:34Z",
-                    "open_issues": 340,
+                    "open_issues": 334,
                     "owner": "doomemacs",
                     "repo": "core",
-                    "stars": 22850,
+                    "stars": 22853,
                     "topics": [
                       "doomemacs",
                       "emacs",
@@ -3028,10 +3028,10 @@
                 "language": "Common Lisp",
                 "license": null,
                 "last_commit": "2026-11-28T01:37:26Z",
-                "open_issues": 93,
+                "open_issues": 96,
                 "owner": "atlas-engineer",
                 "repo": "nyxt",
-                "stars": 11085,
+                "stars": 11088,
                 "topics": [
                   "browser",
                   "common-lisp",
@@ -3450,7 +3450,7 @@
                 "open_issues": 1,
                 "owner": "0intro",
                 "repo": "wmii",
-                "stars": 141,
+                "stars": 140,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:49:05.388Z"
@@ -3465,7 +3465,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T05:24:02.011Z",
+    "last_updated": "2026-12-02T12:49:17.484Z",
     "original_repository_info": {
       "archived": false,
       "description": "The ultimate list of which programs support Vim-like keybindings natively, or how they can be added with extensions. A collaborative project.",
@@ -3477,7 +3477,7 @@
       "open_issues": 0,
       "owner": "erikw",
       "repo": "vim-keybindings-everywhere-the-ultimate-list",
-      "stars": 2631,
+      "stars": 2630,
       "topics": [
         "awesome-list",
         "collaboration",
